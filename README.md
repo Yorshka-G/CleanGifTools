@@ -42,8 +42,8 @@ MP4 解码使用仓库内附带的 `imageio-ffmpeg 0.6.0 / FFmpeg 7.1`，无需�
 ## 快速开始
 
 ```powershell
-git clone <repository-url>
-cd clean_gif_tools
+git clone https://github.com/Yorshka-G/CleanGifTools.git
+cd CleanGifTools
 py -3 -m venv .venv
 & '.\.venv\Scripts\python.exe' -m pip install -r requirements.txt
 powershell -NoProfile -File .\start_tool.ps1
