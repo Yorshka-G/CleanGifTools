@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+.npm-cache/
+.pip-cache/
+.runtime/
+.pytest_cache/
+coverage/
+.coverage
+htmlcov/
+*.pyc
+__pycache__/
+*.log
